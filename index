@@ -1,1 +1,13 @@
+# Koye Odunlami
 
+Operations Research student at Rice University building machine learning, optimization, and embedded hardware projects.
+
+**Links:** [GitHub](https://github.com/koyeodunlami)
+
+## Projects
+
+* [Self-Driving RC Car](projects/rc-car.md) — End-to-end behavioral cloning CNN running on Raspberry Pi and ESP32 hardware.
+* [Hardware Pokémon Battle Simulator](projects/pokemon-sim.md) — C++ multiplayer simulator on dual ESP32-S3 microcontrollers with ESP-NOW wireless sync.
+* [Face Age Prediction CNN](projects/face-age-cnn.md) — TensorFlow CNN trained on ~9,000 images (R² = 0.81, MAE ~7.3–7.4 years).
+* [Traffic Sign Classification CNN](projects/traffic-sign-cnn.md) — 128×128 image classifier with majority-class capping (96–100% precision/recall).
+* [Astrophotos Planner](projects/astrophotos.md) — Python tool ranking dark-sky Milky Way shooting windows from Sun and core altitudes.
